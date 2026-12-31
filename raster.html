@@ -84,56 +84,65 @@
         </nav>
 
         <main>
-            <h2>Che cos'è la codifica bitmap?</h2>
-            <p>
-                La rappresentazione di un'immagine mediante la codifica dei
-                singoli punti che la compongono viene chiamata <strong>codifica 
-                bitmap (o raster)</strong>. L'immagine viene suddivisa in una griglia
-                di cellette elementari chiamate <strong>pixel (picture element)</strong>, 
-                che rappresentano l'unità di misura di riferimento delle 
-                immagini digitalizzate. Più fitta è questa rete di cellette, ovvero 
-                maggiore è il numero di colonne e di righe della griglia, maggiore
-                sarà la definizione dell'immagine (spesso espressa in Megapixel, 
-                moltiplicando la larghezza per l'altezza in pixel) e migliore risulterà la sua qualità visiva.
-            </p>
+            <article>
+                <h2>Immagini Raster, Pixel e Profondità di colore</h2>
+                    <section>
+                        <h3>Che cos'è la codifica bitmap?</h3>
+                        <p>
+                            La rappresentazione di un'immagine mediante la codifica dei
+                            singoli punti che la compongono viene chiamata <strong>codifica 
+                            bitmap (o raster)</strong>. L'immagine viene suddivisa in una griglia
+                            di cellette elementari chiamate <strong>pixel (picture element)</strong>, 
+                            che rappresentano l'unità di misura di riferimento delle 
+                            immagini digitalizzate. Più fitta è questa rete di cellette, ovvero 
+                            maggiore è il numero di colonne e di righe della griglia, maggiore
+                            sarà la definizione dell'immagine (spesso espressa in Megapixel, 
+                            moltiplicando la larghezza per l'altezza in pixel) e migliore risulterà la sua qualità visiva.
+                        </p>
+                    </section>
 
-            <h2>La profondità di colore</h2>
-                <p>
-                    Il numero di bit utilizzati per codificare il colore di un singolo pixel prende il nome 
-                    di <strong>profondità di colore (o profondità di codifica)</strong>. A seconda di quanti bit vengono 
-                    assegnati a ciascun pixel, cambiano le possibilità cromatiche dell'immagine:
-                </p>
+                    <section>
+                        <h3>La profondità di colore</h3>
+                            <p>
+                                Il numero di bit utilizzati per codificare il colore di un singolo pixel prende il nome 
+                                di <strong>profondità di colore (o profondità di codifica)</strong>. A seconda di quanti bit vengono 
+                                assegnati a ciascun pixel, cambiano le possibilità cromatiche dell'immagine:
+                            </p>
 
-                <ul>
-                    <li>
-                        <strong>1 bit (Bianco e nero)</strong>: utilizza un solo bit per ogni celletta, permettendo di rappresentare 
-                        esclusivamente due stati (bianco o nero);
-                    </li>
-                    <li>
-                        <strong>4 bit (16 colori o livelli di grigio)</strong>: consente di definire 2⁴ = 16 tonalità differenti;
-                    </li>
-                    <li>
-                        <strong>8 bit (256 colori o livelli di grigio)</strong>: utilizza un intero byte per pixel, offrendo 2⁸ = 256 sfumature 
-                        di grigio oppure 256 colori selezionati da una specifica tavolozza (colormap);
-                    </li>
-                    <li>
-                        <strong>24 bit (True Color o colori reali)</strong>: dedica un byte (8 bit) a ciascuna 
-                        delle tre componenti cromatiche fondamentali RGB (Rosso, Verde, Blu), raggiungendo circa 16 milioni di colori. 
-                    </li>
-                </ul>
+                            <ul>
+                                <li>
+                                    <strong>1 bit (Bianco e nero)</strong>: utilizza un solo bit per ogni celletta, permettendo di rappresentare 
+                                    esclusivamente due stati (bianco o nero);
+                                </li>
+                                <li>
+                                    <strong>4 bit (16 colori o livelli di grigio)</strong>: consente di definire 2⁴ = 16 tonalità differenti;
+                                </li>
+                                <li>
+                                    <strong>8 bit (256 colori o livelli di grigio)</strong>: utilizza un intero byte per pixel, offrendo 2⁸ = 256 sfumature 
+                                    di grigio oppure 256 colori selezionati da una specifica tavolozza (colormap);
+                                </li>
+                                <li>
+                                    <strong>24 bit (True Color o colori reali)</strong>: dedica un byte (8 bit) a ciascuna 
+                                    delle tre componenti cromatiche fondamentali RGB (Rosso, Verde, Blu), raggiungendo circa 16 milioni di colori. 
+                                </li>
+                            </ul>
 
-                <p>
-                    Se si aggiunge una quarta componente per gestire la trasparenza (canale Alfa), la codifica arriva a 32 bit.
-                </p>
-            
-            <h2>Come si calcola il peso di un'immagine?</h2>
-                <p>
-                    Con il termine <strong>peso</strong> si intende l'occupazione di memoria di un file immagine non compresso. 
-                    Per calcolarlo è sufficiente moltiplicare il numero totale di pixel (<strong>definizione</strong>) per il numero 
-                    di byte necessari a codificare ogni singolo pixel (<strong>profondità</strong>). Ad esempio, un'immagine 
-                    di 640 × 480 pixel conta 307.200 pixel; se salvata in True Color (3 byte per pixel), 
-                    occuperà 921.600 byte, pari a circa 921,6 KB (o 900 KiB dividendo per 1024).
-                </p>
+                            <p>
+                                Se si aggiunge una quarta componente per gestire la trasparenza (canale Alfa), la codifica arriva a 32 bit.
+                            </p>
+                    </section>
+                    
+                    <section>
+                        <h3>Come si calcola il peso di un'immagine?</h3>
+                            <p>
+                                Con il termine <strong>peso</strong> si intende l'occupazione di memoria di un file immagine non compresso. 
+                                Per calcolarlo è sufficiente moltiplicare il numero totale di pixel (<strong>definizione</strong>) per il numero 
+                                di byte necessari a codificare ogni singolo pixel (<strong>profondità</strong>). Ad esempio, un'immagine 
+                                di 640 × 480 pixel conta 307.200 pixel; se salvata in True Color (3 byte per pixel), 
+                                occuperà 921.600 byte, pari a circa 921,6 KB (o 900 KiB dividendo per 1024).
+                            </p>
+                    </section>
+            </article>
         </main>
 
         <footer>
